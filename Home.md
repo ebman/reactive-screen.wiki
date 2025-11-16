@@ -52,21 +52,4 @@
      ---
 
      **Last Updated**: 2025-11-16
-
-∴ Thinking…
-
-  Good! Now I need to wait for the user to confirm they've created the first page, then I can run the automation script to upload the rest.
-
-● ---                                                                                                                            04:01 AM  claude-sonnet-4-5-20250929
-  Instructions:
-
-  1. Copy the text above (the entire Home.md content)
-  2. In your browser:
-    - Paste it into the wiki editor
-    - Make sure the title is "Home"
-    - Click "Save Page"
-  3. Once saved, come back here and type "done"
-
-  Then I'll automatically publish all the remaining wiki pages (Quick Start, Installation Guide, FAQ, Visual Effects Reference)
-  for you!
-
+                                                                                                         
